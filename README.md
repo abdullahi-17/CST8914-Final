@@ -9,6 +9,7 @@
 
 **Jane Akinyi Odhiambo - 041268593**
 **Abdullahi Omer - 040943215**
+**Naol Meherete - 041296107**
 
 ---
 
