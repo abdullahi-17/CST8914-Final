@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore Community Connect workshops and community programs.">
+  <title>Home | Community Connect</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/navigation.js" defer></script>
+  <script src="js/components.js" defer></script>
+  <script src="js/events.js" defer></script>
+  <script src="js/form.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home"><span class="brand-mark" aria-hidden="true">CC</span>Community Connect</a>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="#home" aria-current="page">Home</a></li>
+          <li><a href="#programs">Programs</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main-content" tabindex="-1" class="container">
+    <noscript><p>Enable JavaScript to use the workshops, frequently asked questions and practice inquiry form.</p></noscript>
+    <section id="home" data-view>
+      <div class="hero">
+        <h1 tabindex="-1">Welcome to Community Connect</h1>
+        <p>Build practical skills and meet people in your community through beginner-friendly workshops and programs.</p>
+        <a class="button" href="#programs">Explore programs</a>
+      </div>
+      <section class="home-section">
+        <h2>Find a program that fits</h2>
+        <ul class="overview">
+          <li><h3>Technology</h3><p>Explore cloud computing and digital marketing.</p></li>
+          <li><h3>Creative skills</h3><p>Practice photography with the camera you already have.</p></li>
+          <li><h3>Career development</h3><p>Plan your next step and practice interviews.</p></li>
+          <li><h3>Community development</h3><p>Learn to organize projects with your neighbours.</p></li>
+        </ul>
+      </section>
+      <section class="home-section">
+        <h2>Frequently asked questions</h2>
+        <div class="faq-list">
+          <div class="faq-item">
+            <h3><button type="button" aria-expanded="false" aria-controls="faq-1">Who can join a program?<span aria-hidden="true"></span></button></h3>
+            <div class="faq-answer" id="faq-1" hidden><p>Anyone interested in learning or meeting people in the community can take part. The workshops are designed for beginners.</p></div>
+          </div>
+          <div class="faq-item">
+            <h3><button type="button" aria-expanded="false" aria-controls="faq-2">Do I need to pay?<span aria-hidden="true"></span></button></h3>
+            <div class="faq-answer" id="faq-2" hidden><p>All workshops listed on this demonstration site are free.</p></div>
+          </div>
+          <div class="faq-item">
+            <h3><button type="button" aria-expanded="false" aria-controls="faq-3">Do I need to bring anything?<span aria-hidden="true"></span></button></h3>
+            <div class="faq-answer" id="faq-3" hidden><p>Open the program details to check what to bring. Most workshops provide a worksheet or an example to work from.</p></div>
+          </div>
+          <div class="faq-item">
+            <h3><button type="button" aria-expanded="false" aria-controls="faq-4">How can I ask about a program?<span aria-hidden="true"></span></button></h3>
+            <div class="faq-answer" id="faq-4" hidden><p>Use the <a href="#contact">practice inquiry form</a> on the Contact view. The form shows how an inquiry works without sending your information.</p></div>
+          </div>
+        </div>
+      </section>
+    </section>
+    <!-- Hidden views are removed from the tab order and accessibility tree. -->
+    <section id="programs" data-view hidden>
+      <h1 tabindex="-1">Programs</h1>
+      <p class="intro">Browse six beginner-friendly workshops and community programs.</p>
+      <div class="filter">
+        <label for="category-filter">Filter by category</label>
+        <select id="category-filter">
+          <option value="all">All programs</option>
+          <option value="technology">Technology</option>
+          <option value="creative">Creative skills</option>
+          <option value="career">Career development</option>
+          <option value="community">Community development</option>
+        </select>
+        <p id="program-count" role="status">6 programs found.</p>
+      </div>
+      <div class="program-grid">
+          <article class="card" data-category="creative">
+            <p class="category">Creative skills</p>
+            <h2 id="program-1">Introduction to Photography</h2>
+            <p>Practice composition and lighting with a phone or camera.</p>
+            <button class="button secondary" id="details-1" type="button" aria-labelledby="details-1 program-1">View details</button>
+            <p class="program-description" hidden>Bring a phone or camera. In this two-hour workshop, you’ll take photos indoors and share one with the group for feedback.</p>
+          </article>
+          <article class="card" data-category="career">
+            <p class="category">Career development</p>
+            <h2 id="program-2">Career Development Workshop</h2>
+            <p>Identify your strengths and make a plan for your next career step.</p>
+            <button class="button secondary" id="details-2" type="button" aria-labelledby="details-2 program-2">View details</button>
+            <p class="program-description" hidden>In this 90-minute workshop, you’ll map your skills to a role and leave with a short list of actions to try.</p>
+          </article>
+          <article class="card" data-category="technology">
+            <p class="category">Technology</p>
+            <h2 id="program-3">Introduction to Cloud Computing</h2>
+            <p>Learn how cloud services host websites and store data.</p>
+            <button class="button secondary" id="details-3" type="button" aria-labelledby="details-3 program-3">View details</button>
+            <p class="program-description" hidden>In this two-hour beginner workshop, you’ll explore storage and web hosting through a guided demonstration. No cloud account is required.</p>
+          </article>
+          <article class="card" data-category="technology">
+            <p class="category">Technology</p>
+            <h2 id="program-4">Digital Marketing Fundamentals</h2>
+            <p>Plan a simple online campaign for a community project.</p>
+            <button class="button secondary" id="details-4" type="button" aria-labelledby="details-4 program-4">View details</button>
+            <p class="program-description" hidden>In this 90-minute workshop, you’ll choose an audience, write a sample post and decide how to measure its reach.</p>
+          </article>
+          <article class="card" data-category="career">
+            <p class="category">Career development</p>
+            <h2 id="program-5">Resume and Interview Preparation</h2>
+            <p>Improve a resume bullet and practice answering an interview question.</p>
+            <button class="button secondary" id="details-5" type="button" aria-labelledby="details-5 program-5">View details</button>
+            <p class="program-description" hidden>Bring a sample resume or use the worksheet provided. You’ll spend two hours practicing with examples and getting feedback.</p>
+          </article>
+          <article class="card" data-category="community">
+            <p class="category">Community development</p>
+            <h2 id="program-6">Community Leadership Workshop</h2>
+            <p>Learn to organize volunteers and run a small community project.</p>
+            <button class="button secondary" id="details-6" type="button" aria-labelledby="details-6 program-6">View details</button>
+            <p class="program-description" hidden>In this two-hour workshop, you’ll plan a fictional neighbourhood event and discuss ways to share responsibilities.</p>
+          </article>
+      </div>
+    </section>
+    <section id="contact" data-view hidden>
+      <h1 tabindex="-1">Contact</h1>
+      <div class="contact-layout">
+        <section class="contact-info">
+          <h2>Community Connect</h2>
+          <address>Example email<br>hello@communityconnect.example</address>
+        </section>
+        <section class="form-panel">
+          <h2>Practice inquiry</h2>
+          <p id="form-instructions">Use sample information. This form checks your entries in the browser and sends nothing. All fields are required.</p>
+          <form id="inquiry-form" aria-describedby="form-instructions" novalidate>
+            <p id="form-errors" role="alert" class="error"></p>
+            <div class="field">
+              <label for="full-name">Full name</label>
+              <input id="full-name" autocomplete="name" required>
+              <p class="error" id="full-name-error" hidden></p>
+            </div>
+            <div class="field">
+              <label for="email">Email address</label>
+              <input id="email" type="email" autocomplete="email" required>
+              <p class="error" id="email-error" hidden></p>
+            </div>
+            <div class="field">
+              <label for="program-interest">Program of interest</label>
+              <select id="program-interest" required>
+                <option value="">Select a program</option>
+                <option value="program-1">Introduction to Photography</option>
+                <option value="program-2">Career Development Workshop</option>
+                <option value="program-3">Introduction to Cloud Computing</option>
+                <option value="program-4">Digital Marketing Fundamentals</option>
+                <option value="program-5">Resume and Interview Preparation</option>
+                <option value="program-6">Community Leadership Workshop</option>
+              </select>
+              <p class="error" id="program-interest-error" hidden></p>
+            </div>
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" rows="5" required></textarea>
+              <p class="error" id="message-error" hidden></p>
+            </div>
+            <div class="field">
+              <label class="agreement" for="agreement">
+                <input id="agreement" type="checkbox" required>
+                <span>I understand this is a practice inquiry.</span>
+              </label>
+              <p class="error" id="agreement-error" hidden></p>
+            </div>
+            <button class="button" type="submit">Submit practice inquiry</button>
+            <p id="form-success" role="status"></p>
+          </form>
+        </section>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner"><strong>Community Connect</strong><p>Fictional community organization for a CST8914 group project.</p></div>
+  </footer>
+  <dialog id="program-dialog" aria-labelledby="dialog-title" aria-describedby="dialog-description">
+    <h2 id="dialog-title"></h2>
+    <p id="dialog-description"></p>
+    <form method="dialog"><button class="button" type="submit" autofocus>Close</button></form>
+  </dialog>
+</body>
+</html>
