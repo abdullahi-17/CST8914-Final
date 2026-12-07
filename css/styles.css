@@ -207,10 +207,9 @@ input:not([type="checkbox"]), select, textarea {
 .filter select {
   display: block;
   width: 100%;
-  max-width: 100%;
+  max-width: 22rem;
   min-width: 0;
   box-sizing: border-box;
-  overflow: hidden;
 }
 textarea { resize: vertical; }
 .agreement { display: flex; align-items: flex-start; gap: 0.65rem; padding-block: 0.35rem; }
