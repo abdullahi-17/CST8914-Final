@@ -181,9 +181,14 @@
   <footer class="site-footer">
     <div class="container footer-inner"><strong>Community Connect</strong><p>Fictional community organization for a CST8914 group project.</p></div>
   </footer>
-  <dialog id="program-dialog">
-    <!-- <h2 id="dialog-title"></h2> -->
-    <!-- <p id="dialog-description"></p> -->
+  <dialog id="program-dialog" aria-labelledby="dialog-title" aria-describedby="dialog-description">
+    <h2 id="dialog-title">Program Details</h2>
+    <p id="dialog-description">Information about the selected program.</p>
+
+  <form method="dialog">
+    <button class="button" type="submit">Close</button>
+  </form>
+</dialog>
     <form method="dialog"><button class="button" type="submit" autofocus>Close</button></form>
   </dialog>
 </body>
