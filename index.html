@@ -135,7 +135,10 @@
           <h2>Practice inquiry</h2>
           <p id="form-instructions">Use sample information. This form checks your entries in the browser and sends nothing. All fields are required.</p>
           <form id="inquiry-form" aria-describedby="form-instructions" novalidate>
-            <p id="form-errors" role="alert" class="error"></p>
+            <div class="form-error-summary">
+              <p id="form-errors" role="alert" class="error"></p>
+              <ul id="form-error-links" hidden></ul>
+            </div>
             <div class="field">
               <label for="full-name">Full name (required)</label>
               <input id="full-name" autocomplete="name" required>

@@ -1,5 +1,6 @@
 const inquiryForm = document.querySelector("#inquiry-form");
 const formErrors = document.querySelector("#form-errors");
+const formErrorLinks = document.querySelector("#form-error-links");
 const formSuccess = document.querySelector("#form-success");
 
 const requiredMessages = {
@@ -38,12 +39,37 @@ function showFieldError(field, message) {
   }
 }
 
+function updateErrorLinks() {
+  formErrorLinks.replaceChildren();
+
+  for (const field of inquiryFields) {
+    if (field.getAttribute("aria-invalid") !== "true") {
+      continue;
+    }
+
+    const item = document.createElement("li");
+    const link = document.createElement("a");
+    link.href = "#" + field.id;
+    link.textContent = document.getElementById(field.id + "-error").textContent;
+    link.addEventListener("click", (event) => {
+      // Move directly to the field without changing the SPA route.
+      event.preventDefault();
+      field.focus();
+    });
+    item.append(link);
+    formErrorLinks.append(item);
+  }
+
+  formErrorLinks.hidden = formErrorLinks.childElementCount === 0;
+}
+
 function updateEditedField(event) {
   const field = event.target;
   formSuccess.textContent = "";
   if (field.getAttribute("aria-invalid") === "true") {
     showFieldError(field, getFieldError(field));
-    if (!inquiryForm.querySelector('[aria-invalid="true"]')) {
+    updateErrorLinks();
+    if (formErrorLinks.hidden) {
       formErrors.textContent = "";
     }
   }
@@ -65,6 +91,8 @@ inquiryForm.addEventListener("submit", (event) => {
       firstInvalidField = field;
     }
   }
+
+  updateErrorLinks();
 
   if (firstInvalidField) {
     firstInvalidField.focus();

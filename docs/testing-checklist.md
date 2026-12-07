@@ -32,6 +32,7 @@
 
 - [ ] Check that the form has at least three input types, visible labels for every field, clearly identified required fields and clear instructions.
 - [ ] Submit the empty form. Check that the error summary appears, each field has a specific text error and focus moves to the first invalid field.
+- [ ] Activate each error summary link with Enter. Check that it focuses the matching field, stays on Contact and disappears from the list when the error is corrected.
 - [ ] Check that invalid fields use `aria-invalid` and reference their errors through `aria-describedby`.
 - [ ] Submit with an invalid email and other sample values filled in. Check that focus moves to the email field and the other entries are preserved.
 - [ ] Correct the errors. Check that the messages and invalid states clear.
