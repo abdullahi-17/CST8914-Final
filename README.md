@@ -21,11 +21,11 @@ Community Connect is a fictional community organization created for the CST8914 
 
 ## Group responsibilities
 
-| Member | Name       | Responsibilities                                                           |
-| ------ | ---------- | -------------------------------------------------------------------------- |
-| 1      | _Add name_ | HTML structure, navigation and focus, CSS, contrast and reflow.            |
-| 2      | _Add name_ | FAQ, dialog, program filtering, GitHub Pages and README.                   |
-| 3      | _Add name_ | Inquiry form, validation feedback and accessibility testing documentation. |
+| Member | Name       | Responsibilities                                                                                 |  
+| ------ | ---------- | -------------------------------------------------------------------------------------------------|
+| 1      |  Abdullahi | HTML structure, navigation, focus, CSS, Inquiry form, FAQ, GitHub Pages and README.              |
+| 2      |    Jane    | Accessibility testing, documentation, dialog, Axe, Wave, Keyboard Testing                        |
+| 3      |    Naol    | Accessibility testing, documentation, contrast and reflow, Accessibility insights, Screen reader |
 
 ## Final readiness checklist
 
